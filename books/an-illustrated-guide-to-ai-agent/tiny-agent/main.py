@@ -6,3 +6,4 @@ agent = TinyAgent(llm=llm)
 
 response = agent.run("What is 2 + 2?")
 print(response)
+print(agent.trajectory.runs)
