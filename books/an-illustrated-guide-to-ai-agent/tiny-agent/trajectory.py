@@ -1,0 +1,3 @@
+from illustrated_agents.utils import TrajectoryViewer
+
+TrajectoryViewer(agent.trajectory)
