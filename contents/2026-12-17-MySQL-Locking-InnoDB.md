@@ -37,7 +37,7 @@
 
 #### Next-Key Locks
 
-- Record Locks과 Record Locks의 결합 형태
+- Record Locks과 Gap Locks의 결합 형태
 
 #### Record Locks
 
